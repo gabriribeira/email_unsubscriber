@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# Database (keep the folder, ignore the db files)
+data/*.db
+!data/.gitkeep
+
+# Environment
+.env
+.env.local
+
+# Config with OAuth credentials
+config.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

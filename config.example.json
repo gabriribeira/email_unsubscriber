@@ -1,0 +1,13 @@
+{
+  "_comment": "Copy this file to config.json and add your credentials",
+  "_setup": "See README.md for detailed setup instructions",
+  "_origins": "Add http://localhost:3001 and http://localhost:5173 to JavaScript origins",
+  "_redirect": "Add http://localhost:3001/auth/google/callback to redirect URIs",
+  "google": {
+    "clientId": "YOUR_CLIENT_ID.apps.googleusercontent.com",
+    "clientSecret": "YOUR_CLIENT_SECRET"
+  },
+  "server": {
+    "port": 3001
+  }
+}
