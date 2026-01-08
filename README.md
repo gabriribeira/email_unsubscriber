@@ -1,4 +1,4 @@
-# 📧 Email Subscriptions Cleaner
+# 📧 Email Unsubscriber
 
 A local, privacy-focused tool to manage and unsubscribe from email subscriptions. Similar to "Leave Me Alone" but runs entirely on your machine—no servers, no fees, just you and your inbox.
 
@@ -21,8 +21,8 @@ A local, privacy-focused tool to manage and unsubscribe from email subscriptions
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/email-subscriptions-cleaner.git
-cd email-subscriptions-cleaner
+git clone https://github.com/gabriribeira/email_unsubscriber.git
+cd email_unsubscriber
 
 # Install dependencies
 npm install
